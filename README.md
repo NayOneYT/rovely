@@ -23,12 +23,35 @@ Rovely is an ambitious next-generation social platform designed to surpass exist
 
 **Current Status**: 🚧 **In Development** — Authentication system (login, registration, verification, password recovery) is implemented.
 
----
+## Screenshots
+
+### Authentication
+
+![Login](./docs/screenshots/login.png)
+
+<details>
+<summary>View more screenshots</summary>
+
+### Registration
+
+![Registration](./docs/screenshots/registration.png)
+
+### Email verification
+
+![Email verification](./docs/screenshots/email-verification.png)
+
+### Password reset
+
+![Password reset](./docs/screenshots/password-reset.png)
+
+</details>
 
 ## ✨ Key Features
 
 ### 🧱 Block-Based Content System
+
 Unlike traditional social networks where messages are limited to a single type of content, Rovely uses a flexible block-based system. A single message can contain:
+
 - Text
 - Images
 - Videos
@@ -40,13 +63,16 @@ Unlike traditional social networks where messages are limited to a single type o
 - Any combination of the above
 
 ### 🌊 Flows (Communities)
+
 Access communities through a unique tilde-based URL system (e.g., `~flowname`). Flows feature:
+
 - Public and private flow types
 - Member management with roles (Owner, Moderator, Member)
 - **Pulse System** — A dynamic activity indicator that glows brighter based on community engagement
 - Flow-specific posts and content
 
 ### 💬 Advanced Messaging
+
 - **Multi-Reply System** — Reply to multiple messages simultaneously
 - Smart reply display: shows quoted messages in a compact format with expandable dropdown for 4+ replies
 - Private and group chats
@@ -55,6 +81,7 @@ Access communities through a unique tilde-based URL system (e.g., `~flowname`). 
 - System messages support
 
 ### 👥 Social Features
+
 - **Custom Friend Names & Avatars** — Give your friends special names and avatars visible only to you
 - Follow system
 - Friend requests with status tracking
@@ -64,6 +91,7 @@ Access communities through a unique tilde-based URL system (e.g., `~flowname`). 
 - Social verification badges
 
 ### 🔐 Authentication & Verification
+
 - Email registration with verification
 - Phone number verification via Telegram
 - Google OAuth integration
@@ -73,6 +101,7 @@ Access communities through a unique tilde-based URL system (e.g., `~flowname`). 
 - Password change tracking
 
 ### 📱 Additional Features
+
 - Telegram bot integration for phone verification
 - Real-time notifications
 - Content reporting and moderation system
@@ -84,6 +113,7 @@ Access communities through a unique tilde-based URL system (e.g., `~flowname`). 
 ## 🛠 Tech Stack
 
 ### Backend
+
 - **Runtime**: Node.js 20+
 - **Framework**: Express 5
 - **Language**: TypeScript 6
@@ -97,6 +127,7 @@ Access communities through a unique tilde-based URL system (e.g., `~flowname`). 
 - **Validation**: Zod
 
 ### Frontend
+
 - **Framework**: Vue 3.5 Composition API
 - **Build Tool**: Vite 8
 - **Language**: TypeScript 6
@@ -113,48 +144,60 @@ Access communities through a unique tilde-based URL system (e.g., `~flowname`). 
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js with npm
 - Git
 - Docker
 
 ### Ports
+
 - Backend: 3000
 - Frontend: 5173
 - Postgres: 5432
 - Redis: 6379
 
 ### Process
+
 #### Basic
-1. **Navigate to the directory where the project folder should be located**: 
+
+1. **Navigate to the directory where the project folder should be located**:
+
 ```
 cd *some path*
 ```
 
 2. **Clone repository**:
+
 ```
 git clone https://github.com/NayOneYT/rovely
 ```
 
 3. **Navigate to the project directory**:
+
 ```
 cd rovely
 ```
 
 4. **Configure .env**:
+
 ```
 cd backend
 cp .env.example .env
 ```
-*configure with [Backend .env](#backend-env) section*
+
+_configure with [Backend .env](#backend-env) section_
 
 after configured:
+
 ```
 cd ../frontend
 cp .env.example .env
 ```
-*configure with [Frontend .env](#frontend-env) section*
+
+_configure with [Frontend .env](#frontend-env) section_
 
 5. **Return to the project directory**:
+
 ```
 cd ..
 ```
@@ -162,6 +205,7 @@ cd ..
 #### For further development
 
 1. **Install dependencies**:
+
 ```
 cd backend
 npm i
@@ -173,6 +217,7 @@ cd ..
 #### Launch
 
 1. **Build and run docker compose**:
+
 ```
 docker compose -f compose.dev.yaml up --build
 ```
@@ -192,6 +237,7 @@ The repository includes pre-configured `.vscode/settings.json` (custom icon mapp
 ## 🔧 Environment Variables
 
 ### Backend .env
+
 ```
 # Node Environment
 NODE_ENV=development
@@ -221,12 +267,14 @@ REDIS_URL=redis://redis:6379 (default in dev)
 ```
 
 ### Frontend .env
+
 ```
 # Google OAuth (Vite requires VITE_ prefix for client-side variables)
 VITE_GOOGLE_CLIENT_ID=your_google_client_id_here
 ```
 
 ### Getting API Keys
+
 - **Resend API Key**: Sign up at [resend.com](https://resend.com)
 - **Telegram Bot Token**: Create a bot via [@BotFather](https://t.me/botfather) on Telegram
 - **Google OAuth**: Create credentials at [Google Cloud Console](https://console.cloud.google.com)
@@ -236,6 +284,7 @@ VITE_GOOGLE_CLIENT_ID=your_google_client_id_here
 ## 🗺 Roadmap
 
 ### ✅ Completed
+
 - [x] User login
 - [x] User registration
 - [x] Email verification system
@@ -245,9 +294,11 @@ VITE_GOOGLE_CLIENT_ID=your_google_client_id_here
 - [x] Password recovery
 
 ### 🚧 In Progress
+
 - [ ] Profile management
 
 ### 📋 Planned
+
 - [ ] File upload via AWS S3
 - [ ] Profile photos gallery
 - [ ] Profile music integration
